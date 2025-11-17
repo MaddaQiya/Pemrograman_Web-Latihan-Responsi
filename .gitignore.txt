@@ -1,0 +1,17 @@
+# Ignore config dengan password (uncomment jika perlu)
+# config.php
+
+# Ignore database backup
+*.sql
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
